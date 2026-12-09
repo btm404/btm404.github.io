@@ -1,7 +1,7 @@
 # Calculators & Tools
 
-Übersichtsseite aller Rechner und Werkzeuge von tangomike – ein einzelnes
-HTML-Dokument, ohne Server, ohne Tracking, ohne externe Abhängigkeiten.
+Übersichtsseite aller Rechner, Werkzeuge und Spiele von tangomike – ein
+einzelnes HTML-Dokument, ohne Server, ohne Tracking, ohne externe Abhängigkeiten.
 
 **Live:** https://btm404.github.io/
 
@@ -11,7 +11,7 @@ HTML-Dokument, ohne Server, ohne Tracking, ohne externe Abhängigkeiten.
 
 | Bereich | Funktion |
 |---------|----------|
-| **Verzeichnis** | Je Anwendung eine Schaltfläche mit Nummer, Name und Kurzbeschreibung; ein Klick öffnet die Anwendung. |
+| **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele); je Anwendung eine Schaltfläche mit Nummer, Name und Kurzbeschreibung; ein Klick öffnet die Anwendung. |
 | **Datenschutz** | Zentraler Datenschutzhinweis für alle Anwendungen (Abschnitt `#datenschutz`). |
 
 Die aktuellen Einträge stehen auf der Seite selbst.
@@ -28,7 +28,7 @@ Daten.
 
 ## Annahmen & Grenzen
 
-Privates, nicht kommerzielles Angebot. Die verlinkten Anwendungen liefern
+Privates, nicht kommerzielles Angebot. Die verlinkten Rechner liefern
 unverbindliche Modellrechnungen; Einzelheiten stehen in der jeweiligen
 Anwendung.
 
