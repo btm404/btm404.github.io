@@ -14,12 +14,14 @@ Server, ohne externe Abhängigkeiten.
 
 | Bereich | Funktion |
 |---------|----------|
-| **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele); je Anwendung eine Schaltfläche mit Symbol, Name und Kurzbeschreibung; ein Klick öffnet die Anwendung. |
-| **Anzeige anpassen** | Über das Zahnrad oben rechts lassen sich Empfehlung und Kategorien ein- und ausblenden und die Darstellung wählen (Auto, Tag, Nacht); standardmäßig ist alles sichtbar und die Darstellung folgt dem Gerät. Die Auswahl wird nicht gespeichert. |
+| **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele); je Anwendung eine Schaltfläche mit Symbol, Name und Kurzbeschreibung; ein Klick öffnet die Anwendung. Die neueste Anwendung trägt einen „NEU“-Stempel. |
+| **Schnellsuche** | Die Lupe oben links öffnet ein Suchfeld; schon beim Tippen bleiben nur passende Einträge stehen (Name, Beschreibung und Stichworte, ohne Rücksicht auf Groß- und Kleinschreibung oder Umlaut-Schreibweise wie „ä“/„ae“). Escape leert das Feld. Nichts wird gespeichert oder übertragen. |
+| **Ich vertraue auf** | Zwei Links zu datenschutzfreundlichen Diensten (DuckDuckGo, Proton); unbezahlt, ohne Logos, öffnen in einem neuen Tab, ohne Weitergabe der Herkunftsseite. |
+| **Anzeige anpassen** | Über das Zahnrad oben rechts lassen sich „Ich vertraue auf“ und die Kategorien ein- und ausblenden und die Darstellung wählen (Auto, Tag, Nacht); standardmäßig ist alles sichtbar und die Darstellung folgt dem Gerät. Die Auswahl wird nicht gespeichert. |
 | **Nachtmodus** | Dunkles Design „Kartentisch bei Nacht“, automatisch bei eingeschaltetem Dunkelmodus des Geräts. |
-| **Empfehlung des Tages** | Ein Textlink zu einem datenschutzfreundlichen Dienst (derzeit DuckDuckGo); unbezahlt, ohne Logo, ohne Weitergabe der Herkunftsseite. |
 | **Datenschutz** | Zentraler Datenschutzhinweis für alle Anwendungen (Abschnitt `#datenschutz`). |
-| **404-Seite** | Bei falscher Adresse (z. B. Groß- und Kleinschreibung) erscheint eine eigene Seite mit Links zu allen Anwendungen. |
+| **404-Seite** | Bei falscher Adresse (z. B. Groß- und Kleinschreibung) erscheint eine eigene Seite mit Links zu allen Anwendungen; Darstellung ebenfalls über das Zahnrad wählbar. |
+| **App-Ansicht** | Über „Zum Home-Bildschirm“ öffnet sich die Seite ohne Adressleiste (Web-App-Manifest, ohne Offline-Speicher). |
 
 Die aktuellen Einträge stehen auf der Seite selbst.
 
@@ -28,10 +30,11 @@ Die aktuellen Einträge stehen auf der Seite selbst.
 ## Bedienung
 
 Eintrag antippen oder anklicken – die jeweilige Anwendung öffnet sich im selben
-Tab. Das Zahnrad blendet einzelne Bereiche aus (reines CSS; in sehr alten
-Browsern fehlt es, dann ist immer alles sichtbar). Die Seite funktioniert ohne
-JavaScript; sie speichert und überträgt keine
-Daten. Erst beim Anklicken der Empfehlung wird eine Verbindung zum externen
+Tab; Links unter „Ich vertraue auf“ öffnen in einem neuen Tab. Die Lupe öffnet
+die Schnellsuche, das Zahnrad blendet einzelne Bereiche aus und wählt die
+Darstellung. Die Seite funktioniert auch ohne JavaScript: Dann fehlt nur die
+Lupe, alle Einträge bleiben sichtbar. Sie speichert und überträgt keine Daten.
+Erst beim Anklicken eines externen Links wird eine Verbindung zum jeweiligen
 Anbieter aufgebaut.
 
 ---
@@ -47,8 +50,9 @@ Anbieter verantwortlich.
 
 ## Technik
 
-- Eine einzige HTML-Datei, reines HTML/CSS, keine Frameworks, kein JavaScript; dazu `404.html`.
-- `og.png` ist das Vorschaubild für Messenger, `apple-touch-icon.png` und `icon-192.png` sind die Symbole für den Home-Bildschirm aller Seiten.
+- Eine einzige HTML-Datei, reines HTML/CSS, keine Frameworks; JavaScript nur für die Schnellsuche. Dazu `404.html`.
+- Strenge Content Security Policy: Die Seite darf nichts von außen nachladen.
+- `manifest.json` für die App-Ansicht; `og.png` ist das Vorschaubild für Messenger, `apple-touch-icon.png`, `icon-192.png` und `icon-512.png` sind die Symbole für den Home-Bildschirm aller Seiten.
 - Schriften als Teilmenge direkt eingebettet; keine externen Abrufe.
 - Keine Cookies, keine Speicherung auf dem Gerät, kein Tracking.
 - `index.html` ist minifiziert.
