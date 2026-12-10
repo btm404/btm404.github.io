@@ -1,7 +1,10 @@
-# Calculators & Tools
+# Calculators, Tools & Games
 
-Übersichtsseite aller Rechner, Werkzeuge und Spiele von tangomike – ein
-einzelnes HTML-Dokument, ohne Server, ohne Tracking, ohne externe Abhängigkeiten.
+*Döner mit alles – Internet ohne Kekse.*
+
+Übersichtsseite von tangomike: nützliche Rechner, kleine Werkzeuge und Spiele,
+ganz ohne Datenkraken, Tracking und Werbung. Ein einzelnes HTML-Dokument, ohne
+Server, ohne externe Abhängigkeiten.
 
 **Live:** https://btm404.github.io/
 
@@ -12,6 +15,7 @@ einzelnes HTML-Dokument, ohne Server, ohne Tracking, ohne externe Abhängigkeite
 | Bereich | Funktion |
 |---------|----------|
 | **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele); je Anwendung eine Schaltfläche mit Nummer, Name und Kurzbeschreibung; ein Klick öffnet die Anwendung. |
+| **Empfehlung des Tages** | Ein Textlink zu einem datenschutzfreundlichen Dienst (derzeit DuckDuckGo); unbezahlt, ohne Logo, ohne Weitergabe der Herkunftsseite. |
 | **Datenschutz** | Zentraler Datenschutzhinweis für alle Anwendungen (Abschnitt `#datenschutz`). |
 
 Die aktuellen Einträge stehen auf der Seite selbst.
@@ -22,7 +26,8 @@ Die aktuellen Einträge stehen auf der Seite selbst.
 
 Eintrag antippen oder anklicken – die jeweilige Anwendung öffnet sich im selben
 Tab. Die Seite funktioniert ohne JavaScript; sie speichert und überträgt keine
-Daten.
+Daten. Erst beim Anklicken der Empfehlung wird eine Verbindung zum externen
+Anbieter aufgebaut.
 
 ---
 
@@ -30,7 +35,8 @@ Daten.
 
 Privates, nicht kommerzielles Angebot. Die verlinkten Rechner liefern
 unverbindliche Modellrechnungen; Einzelheiten stehen in der jeweiligen
-Anwendung.
+Anwendung. Empfehlungen sind unbezahlt; für Inhalte externer Seiten sind deren
+Anbieter verantwortlich.
 
 ---
 
