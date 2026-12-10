@@ -2,8 +2,8 @@
 
 *Döner mit alles – Internet ohne Kekse.*
 
-Übersichtsseite von tangomike: nützliche Rechner, kleine Werkzeuge und Spiele,
-ganz ohne Datenkraken, Tracking und Werbung. Ein einzelnes HTML-Dokument, ohne
+Übersichtsseite von tangomike. Alles an einem Ort: nützliche Rechner, kleine
+Werkzeuge und Spiele, ganz ohne Datenkraken, Tracking und Werbung. Ein einzelnes HTML-Dokument, ohne
 Server, ohne externe Abhängigkeiten.
 
 **Live:** https://btm404.github.io/
@@ -15,6 +15,7 @@ Server, ohne externe Abhängigkeiten.
 | Bereich | Funktion |
 |---------|----------|
 | **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele); je Anwendung eine Schaltfläche mit Nummer, Name und Kurzbeschreibung; ein Klick öffnet die Anwendung. |
+| **Anzeige anpassen** | Über das Zahnrad oben rechts lassen sich Empfehlung und Kategorien ein- und ausblenden; standardmäßig ist alles sichtbar. Die Auswahl wird nicht gespeichert. |
 | **Empfehlung des Tages** | Ein Textlink zu einem datenschutzfreundlichen Dienst (derzeit DuckDuckGo); unbezahlt, ohne Logo, ohne Weitergabe der Herkunftsseite. |
 | **Datenschutz** | Zentraler Datenschutzhinweis für alle Anwendungen (Abschnitt `#datenschutz`). |
 
@@ -25,7 +26,9 @@ Die aktuellen Einträge stehen auf der Seite selbst.
 ## Bedienung
 
 Eintrag antippen oder anklicken – die jeweilige Anwendung öffnet sich im selben
-Tab. Die Seite funktioniert ohne JavaScript; sie speichert und überträgt keine
+Tab. Das Zahnrad blendet einzelne Bereiche aus (reines CSS; in sehr alten
+Browsern fehlt es, dann ist immer alles sichtbar). Die Seite funktioniert ohne
+JavaScript; sie speichert und überträgt keine
 Daten. Erst beim Anklicken der Empfehlung wird eine Verbindung zum externen
 Anbieter aufgebaut.
 
