@@ -14,10 +14,12 @@ Server, ohne externe Abhängigkeiten.
 
 | Bereich | Funktion |
 |---------|----------|
-| **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele); je Anwendung eine Schaltfläche mit Nummer, Name und Kurzbeschreibung; ein Klick öffnet die Anwendung. |
-| **Anzeige anpassen** | Über das Zahnrad oben rechts lassen sich Empfehlung und Kategorien ein- und ausblenden; standardmäßig ist alles sichtbar. Die Auswahl wird nicht gespeichert. |
+| **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele); je Anwendung eine Schaltfläche mit Symbol, Name und Kurzbeschreibung; ein Klick öffnet die Anwendung. |
+| **Anzeige anpassen** | Über das Zahnrad oben rechts lassen sich Empfehlung und Kategorien ein- und ausblenden und die Darstellung wählen (Auto, Tag, Nacht); standardmäßig ist alles sichtbar und die Darstellung folgt dem Gerät. Die Auswahl wird nicht gespeichert. |
+| **Nachtmodus** | Dunkles Design „Kartentisch bei Nacht“, automatisch bei eingeschaltetem Dunkelmodus des Geräts. |
 | **Empfehlung des Tages** | Ein Textlink zu einem datenschutzfreundlichen Dienst (derzeit DuckDuckGo); unbezahlt, ohne Logo, ohne Weitergabe der Herkunftsseite. |
 | **Datenschutz** | Zentraler Datenschutzhinweis für alle Anwendungen (Abschnitt `#datenschutz`). |
+| **404-Seite** | Bei falscher Adresse (z. B. Groß- und Kleinschreibung) erscheint eine eigene Seite mit Links zu allen Anwendungen. |
 
 Die aktuellen Einträge stehen auf der Seite selbst.
 
@@ -45,7 +47,8 @@ Anbieter verantwortlich.
 
 ## Technik
 
-- Eine einzige HTML-Datei, reines HTML/CSS, keine Frameworks, kein JavaScript.
+- Eine einzige HTML-Datei, reines HTML/CSS, keine Frameworks, kein JavaScript; dazu `404.html`.
+- `og.png` ist das Vorschaubild für Messenger, `apple-touch-icon.png` und `icon-192.png` sind die Symbole für den Home-Bildschirm aller Seiten.
 - Schriften als Teilmenge direkt eingebettet; keine externen Abrufe.
 - Keine Cookies, keine Speicherung auf dem Gerät, kein Tracking.
 - `index.html` ist minifiziert.
