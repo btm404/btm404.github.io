@@ -16,9 +16,10 @@ Server, ohne externe Abhängigkeiten.
 |---------|----------|
 | **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele); je Anwendung eine Schaltfläche mit Symbol, Name und Kurzbeschreibung; ein Klick öffnet die Anwendung. Die neueste Anwendung trägt einen „NEU“-Stempel. |
 | **Schnellsuche** | Die Lupe oben links öffnet ein Suchfeld; schon beim Tippen bleiben nur passende Einträge stehen (Name, Beschreibung und Stichworte, ohne Rücksicht auf Groß- und Kleinschreibung oder Umlaut-Schreibweise wie „ä“/„ae“). Escape leert das Feld. Nichts wird gespeichert oder übertragen. |
-| **Ich vertraue auf** | Zwei Links zu datenschutzfreundlichen Diensten (DuckDuckGo, Proton); unbezahlt, ohne Logos, öffnen in einem neuen Tab, ohne Weitergabe der Herkunftsseite. |
+| **Ich vertraue auf** | Unter den Kategorien zwei Links zu datenschutzfreundlichen Diensten (DuckDuckGo, Proton); unbezahlt, ohne Logos, öffnen in einem neuen Tab, ohne Weitergabe der Herkunftsseite. |
 | **Anzeige anpassen** | Über das Zahnrad oben rechts lassen sich „Ich vertraue auf“ und die Kategorien ein- und ausblenden und die Darstellung wählen (Auto, Tag, Nacht); standardmäßig ist alles sichtbar und die Darstellung folgt dem Gerät. Die Auswahl wird nicht gespeichert. |
 | **Nachtmodus** | Dunkles Design „Kartentisch bei Nacht“, automatisch bei eingeschaltetem Dunkelmodus des Geräts. |
+| **Über btm404** | Das Strichmännchen ganz unten führt zur Seite „Über btm404“ (https://btm404.github.io/About/). |
 | **Datenschutz** | Zentraler Datenschutzhinweis für alle Anwendungen (Abschnitt `#datenschutz`). |
 | **404-Seite** | Bei falscher Adresse (z. B. Groß- und Kleinschreibung) erscheint eine eigene Seite mit Links zu allen Anwendungen; Darstellung ebenfalls über das Zahnrad wählbar. |
 | **App-Ansicht** | Über „Zum Home-Bildschirm“ öffnet sich die Seite ohne Adressleiste (Web-App-Manifest, ohne Offline-Speicher). |
@@ -34,8 +35,9 @@ Tab; Links unter „Ich vertraue auf“ öffnen in einem neuen Tab. Die Lupe öf
 die Schnellsuche, das Zahnrad blendet einzelne Bereiche aus und wählt die
 Darstellung. Die Seite funktioniert auch ohne JavaScript: Dann fehlt nur die
 Lupe, alle Einträge bleiben sichtbar. Sie speichert und überträgt keine Daten.
-Erst beim Anklicken eines externen Links wird eine Verbindung zum jeweiligen
-Anbieter aufgebaut.
+Manche Browser bauen von sich aus schon vor dem Anklicken eine Verbindung zu
+verlinkten Seiten auf; die Seite bittet per `x-dns-prefetch-control`, darauf zu
+verzichten, kann es aber nicht erzwingen.
 
 ---
 
