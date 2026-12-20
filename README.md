@@ -57,7 +57,8 @@ Der Kalender rechnet offline: bewegliche Tage aus dem Ostersonntag (Osterformel
 nach Gauß, geprüft für 2026–2035), wochentagsgebundene Tage nach Regel. Gedenk-
 und Aktionstage: nur Datum und Name, eigene Auswahl harmloser, unpolitischer
 Tage, abgeglichen mit der Wikipedia-Seite „Liste von Gedenk- und Aktionstagen“
-(Stand 19.12.2026). Zufall für Begrüßung und Zufallsspiel über
+(Stand 19.12.2026), kuriose Tage nach der Übersicht „Kuriose Feiertage“ von
+karrierebibel.de (Stand 20.12.2026). Zufall für Begrüßung und Zufallsspiel über
 `crypto.getRandomValues` mit Verwerfungsverfahren.
 
 ---
