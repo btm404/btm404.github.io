@@ -18,13 +18,13 @@ HTML-Dokument, ohne Server, ohne externe Abhängigkeiten.
 | **Teilen** | Der Knopf oben rechts gibt die Adresse https://www.btm404.de/ an die Teilen-Funktion des Geräts weiter (Messenger, Mail …); wo es die nicht gibt, wird die Adresse in die Zwischenablage kopiert. |
 | **Gruß** | Groß und farbig über dem Logo; wechselt nach Datum: „Frohe Weihnachten“ (1. Advent bis 26.12.), „Guten Rutsch“ (27.–31.12.), „Frohes neues Jahr“ (1.–13.1.), „Kölle Alaaf“ (11.11. sowie 14.1. bis Aschermittwoch), „Frohe Ostern“, „Frohe Pfingsten“; sonst „Übersicht“. |
 | **Deko** | Wechselt nach Datum: Schneefall, Weihnachtsmütze und Sterne (15.11.–26.12.), Feuerwerk und Partyhut (27.12.–13.1.), Konfetti und Karnevalsmütze (14.1. bis Aschermittwoch), Hasenohren und Ostereier (drei Wochen vor bis Mittwoch nach Ostern); sonst keine. |
-| **Abreißkalender** | Zahl, Wochentag und Monat des Tages, daneben die aktuelle Mondphase als kleines Symbol; darunter gesetzliche Feiertage (Deutschland, NRW), Brauchtums- und christliche Tage sowie ausgewählte Gedenk- und Aktionstage. |
+| **Abreißkalender** | Zahl, Wochentag und Monat des Tages, daneben die aktuelle Mondphase als kleiner, selbst gezeichneter Mond mit seinen bekannten Meeren und Kratern; darunter gesetzliche Feiertage (Deutschland, NRW), Brauchtums- und christliche Tage sowie ausgewählte Gedenk- und Aktionstage. |
 | **Begrüßung** | Über den Einträgen eine zur Uhrzeit passende Begrüßung mit einem Spruch, bei jedem Aufruf zufällig gewählt. |
 | **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele); je Anwendung eine Schaltfläche mit Symbol, Name und Kurzbeschreibung. Je Kategorie stehen die ersten drei Einträge offen; der Rest klappt über einen Pfeil auf. Die Schnellsuche findet auch eingeklappte Einträge. |
 | **Zufallsspiel** | Ein Knopf am Anfang der Spiele öffnet ein zufällig gewähltes Spiel. |
 | **Menü** | Die drei Striche oben links klappen eine kurze Liste aller Anwendungen auf. |
 | **Schnellsuche** | Die Lupe öffnet ein Suchfeld; schon beim Tippen bleiben nur passende Einträge stehen (Name, Beschreibung und Stichworte, ohne Rücksicht auf Groß- und Kleinschreibung oder Umlaut-Schreibweise wie „ä“/„ae“). Escape leert das Feld. |
-| **Ich vertraue auf** | Unter den Kategorien Links zu Diensten, denen der Rechteinhaber vertraut (DuckDuckGo, Proton, Quad9, Signal, Firefox); unbezahlt, ohne Logos, öffnen in einem neuen Tab, ohne Weitergabe der Herkunftsseite. |
+| **Ich vertraue auf** | Unter den Kategorien Links zu Diensten, denen der Rechteinhaber vertraut (DuckDuckGo, Proton, Quad9, Signal, Firefox); die ersten drei stehen offen, der Rest klappt auf; unbezahlt, ohne Logos, öffnen in einem neuen Tab, ohne Weitergabe der Herkunftsseite. |
 | **Anzeige anpassen** | Über das Zahnrad lassen sich „Ich vertraue auf“ und die Kategorien ein- und ausblenden und die Darstellung wählen (Auto, Tag, Nacht). Die Auswahl wird nicht gespeichert. |
 | **Nachtmodus** | Dunkles Design „Kartentisch bei Nacht“, automatisch bei eingeschaltetem Dunkelmodus des Geräts. |
 | **Über btm404** | Das Strichmännchen über dem Schlusssatz führt zur Seite „Über btm404“ (https://www.btm404.de/About/). |
