@@ -3,8 +3,8 @@
 *Döner mit alles – Internet ohne Kekse.*
 
 Übersichtsseite von tangomike. Alles an einem Ort: nützliche Rechner, kleine
-Werkzeuge und Spiele, ganz ohne Datenkraken, Tracking und Werbung. Ein einzelnes
-HTML-Dokument, ohne Server, ohne externe Abhängigkeiten.
+Werkzeuge und Spiele, ganz ohne Datenkraken, Tracking, Werbung und Popups. Ein
+einzelnes HTML-Dokument, ohne Server, ohne externe Abhängigkeiten.
 
 **Live:** https://www.btm404.de/
 
@@ -17,8 +17,8 @@ HTML-Dokument, ohne Server, ohne externe Abhängigkeiten.
 | **Kopf** | Oben links Menü und Lupe, rechts „Teilen“ und das Zahnrad; darunter ein Gruß zur Jahreszeit, das Logo btm404 und der Titel. |
 | **Teilen** | Der Knopf oben rechts gibt die Adresse https://www.btm404.de/ an die Teilen-Funktion des Geräts weiter (Messenger, Mail …); wo es die nicht gibt, wird die Adresse in die Zwischenablage kopiert. |
 | **Gruß** | Groß und farbig über dem Logo; wechselt nach Datum: „Frohe Weihnachten“ (1. Advent bis 26.12.), „Guten Rutsch“ (27.–31.12.), „Frohes neues Jahr“ (1.–13.1.), „Kölle Alaaf“ (11.11. sowie 14.1. bis Aschermittwoch), „Frohe Ostern“, „Frohe Pfingsten“; sonst „Übersicht“. |
-| **Deko** | Wechselt nach Datum: Schneefall, Weihnachtsmütze und Sterne (15.11.–26.12.; der Schnee bleibt unten im Kopfbereich liegen, solange die Seite offen ist), Feuerwerk und Partyhut (27.12.–13.1.), Konfetti mit Bonbons, das liegen bleibt, und Narrenkappe (14.1. bis Aschermittwoch), Hasenohren und Ostereier (drei Wochen vor bis Mittwoch nach Ostern); sonst keine. |
-| **Abreißkalender** | Zahl, Wochentag, Monat und Kalenderwoche des Tages, daneben die aktuelle Mondphase als kleiner, selbst gezeichneter Mond mit seinen bekannten Meeren und Kratern; darunter gesetzliche Feiertage (Deutschland, NRW), Brauchtums- und christliche Tage sowie ausgewählte Gedenk- und Aktionstage. |
+| **Deko** | Wechselt nach Datum: Schneefall, Weihnachtsmütze und Sterne (15.11.–26.12.; der Schnee bleibt unten im Kopfbereich liegen, solange die Seite offen ist), Feuerwerk und Partyhut (27.12.–13.1.), Konfetti und Karnevalsmütze (14.1. bis Aschermittwoch), Hasenohren und Ostereier (drei Wochen vor bis Mittwoch nach Ostern); sonst keine. |
+| **Abreißkalender** | Zahl, Wochentag, Monat und Kalenderwoche des Tages, daneben die aktuelle Mondphase als kleines Bild der echten Mondvorderseite; darunter gesetzliche Feiertage (Deutschland, NRW), Brauchtums- und christliche Tage sowie ausgewählte Gedenk- und Aktionstage. |
 | **Begrüßung** | Über den Einträgen eine zu Uhrzeit und Wochentag passende Begrüßung mit einem Spruch, bei jedem Aufruf zufällig gewählt. |
 | **Uhr** | Rote LED-Uhr mit Sekunden und dem Buchstaben der Zeitzone (A = MEZ, B = MESZ); Antippen wechselt auf UTC („Z“) und zurück. |
 | **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele); je Anwendung eine Schaltfläche mit Symbol, Name und Kurzbeschreibung. Je Kategorie stehen die ersten drei Einträge offen; der Rest klappt über einen Pfeil auf. Die Schnellsuche findet auch eingeklappte Einträge. |
@@ -67,7 +67,9 @@ Tage, abgeglichen mit der Wikipedia-Seite „Liste von Gedenk- und Aktionstagen�
 (Stand 19.12.2026), kuriose Tage nach der Übersicht „Kuriose Feiertage“ von
 karrierebibel.de (Stand 20.12.2026). Die Mondphase ist eine Näherung über den mittleren
 synodischen Monat (29,53 Tage ab dem Neumond vom 6.1.2000) und kann um bis zu
-einen Tag von den Mondkalendern abweichen. Zufall für Begrüßung und Zufallsspiel über
+einen Tag von den Mondkalendern abweichen. Mondbild: berechnet aus der Mondkarte
+des Lunar Reconnaissance Orbiter (NASA’s Scientific Visualization Studio, CGI Moon
+Kit); die NASA steht in keiner Verbindung zu dieser Seite. Zufall für Begrüßung und Zufallsspiel über
 `crypto.getRandomValues` mit Verwerfungsverfahren.
 
 Offline: Mit Netz wird immer die aktuelle Fassung geladen, die abgelegte Kopie
