@@ -17,7 +17,7 @@ HTML-Dokument, ohne Server, ohne externe Abhängigkeiten.
 | **Kopf** | Oben links Menü und Lupe, rechts „Teilen“ und das Zahnrad; darunter ein Gruß zur Jahreszeit, das Logo btm404 und der Titel. |
 | **Teilen** | Der Knopf oben rechts gibt die Adresse https://www.btm404.de/ an die Teilen-Funktion des Geräts weiter (Messenger, Mail …); wo es die nicht gibt, wird die Adresse in die Zwischenablage kopiert. |
 | **Gruß** | Groß und farbig über dem Logo; wechselt nach Datum: „Frohe Weihnachten“ (1. Advent bis 26.12.), „Guten Rutsch“ (27.–31.12.), „Frohes neues Jahr“ (1.–13.1.), „Kölle Alaaf“ (11.11. sowie 14.1. bis Aschermittwoch), „Frohe Ostern“, „Frohe Pfingsten“; sonst „Übersicht“. |
-| **Deko** | Wechselt nach Datum: Schneefall, Weihnachtsmütze und Sterne (15.11.–26.12.), Feuerwerk und Partyhut (27.12.–13.1.), Konfetti und Karnevalsmütze (14.1. bis Aschermittwoch), Hasenohren und Ostereier (drei Wochen vor bis Mittwoch nach Ostern); sonst keine. |
+| **Deko** | Wechselt nach Datum: Schneefall, Weihnachtsmütze und Sterne (15.11.–26.12.; der Schnee bleibt unten im Kopfbereich liegen, solange die Seite offen ist), Feuerwerk und Partyhut (27.12.–13.1.), Konfetti und Karnevalsmütze (14.1. bis Aschermittwoch), Hasenohren und Ostereier (drei Wochen vor bis Mittwoch nach Ostern); sonst keine. |
 | **Abreißkalender** | Zahl, Wochentag, Monat und Kalenderwoche des Tages, daneben die aktuelle Mondphase als kleiner, selbst gezeichneter Mond mit seinen bekannten Meeren und Kratern; darunter gesetzliche Feiertage (Deutschland, NRW), Brauchtums- und christliche Tage sowie ausgewählte Gedenk- und Aktionstage. |
 | **Begrüßung** | Über den Einträgen eine zu Uhrzeit und Wochentag passende Begrüßung mit einem Spruch, bei jedem Aufruf zufällig gewählt. |
 | **Uhr** | Rote LED-Uhr mit Sekunden und dem Buchstaben der Zeitzone (A = MEZ, B = MESZ); Antippen wechselt auf UTC („Z“) und zurück. |
@@ -31,7 +31,7 @@ HTML-Dokument, ohne Server, ohne externe Abhängigkeiten.
 | **Über btm404** | Das Strichmännchen über dem Schlusssatz führt zur Seite „Über btm404“ (https://www.btm404.de/About/). |
 | **Kontakt und Rechte** | Im Fuß: „Kontakt, Lob und Tadel“ per E-Mail an operator@btm404.de; „Nutzung und Rechte“ ist aufklappbar. |
 | **Datenschutz** | Zentraler Datenschutzhinweis für alle Anwendungen (Abschnitt `#datenschutz`); der erste Absatz steht sichtbar, der Rest ist aufklappbar und öffnet sich beim Aufruf über `#datenschutz` von selbst. |
-| **404-Seite** | Bei falscher Adresse (z. B. Groß- und Kleinschreibung) erscheint eine eigene Seite mit Links zu allen Anwendungen. |
+| **404-Seite** | Bei falscher Adresse (z. B. Groß- und Kleinschreibung) erscheint eine eigene Seite mit Links zu allen Anwendungen. Davor steht ein Fenster „Verbindungsaufbau“: Auf Knopfdruck wählt es sich wie ein altes 56k-Modem ein, mit im Browser erzeugtem Ton (keine Aufnahme); „Überspringen“ führt sofort zur Seite. |
 | **Als App** | Links unter dem Einleitungstext: Anleitung, wie sich die Seite über den Home-Bildschirm ohne Adressleiste öffnet (Web-App-Manifest); wo der Browser es anbietet, mit Knopf „Jetzt installieren“. |
 | **Offline** | Daneben legt „Jetzt herunterladen“ alle Seiten auf dem Gerät ab (etwa 3 MB), damit sie ohne Netz funktionieren; „Offline-Daten löschen“ entfernt sie wieder. Ohne diesen Klick wird nichts abgelegt. |
 | **Schreib mir** | Rechts daneben öffnet „Mail schreiben“ das Mailprogramm mit einer Nachricht an operator@btm404.de – für Ideen und gefundene Fehler. |
