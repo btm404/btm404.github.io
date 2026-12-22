@@ -21,7 +21,7 @@ einzelnes HTML-Dokument, ohne Server, ohne externe Abhängigkeiten.
 | **Abreißkalender** | Zahl, Wochentag, Monat und Kalenderwoche des Tages, daneben die aktuelle Mondphase als kleines Bild der echten Mondvorderseite; darunter gesetzliche Feiertage (Deutschland, NRW), Brauchtums- und christliche Tage sowie ausgewählte Gedenk- und Aktionstage. |
 | **Begrüßung** | Über den Einträgen eine zu Uhrzeit und Wochentag passende Begrüßung mit einem Spruch, bei jedem Aufruf zufällig gewählt. |
 | **Uhr** | Rote LED-Uhr mit Sekunden und dem Buchstaben der Zeitzone (A = MEZ, B = MESZ); Antippen wechselt auf UTC („Z“) und zurück. |
-| **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele); je Anwendung eine Schaltfläche mit Symbol, Name und Kurzbeschreibung. Je Kategorie stehen die ersten drei Einträge offen; der Rest klappt über einen Pfeil auf. Die Schnellsuche findet auch eingeklappte Einträge. |
+| **Verzeichnis** | Nach Kategorien gegliedert (Rechner & Werkzeuge, Spiele & Wissen); je Anwendung eine Schaltfläche mit Symbol, Name und Kurzbeschreibung. Je Kategorie stehen die ersten drei Einträge offen; der Rest klappt über einen Pfeil auf. Die Schnellsuche findet auch eingeklappte Einträge. |
 | **Zufallsspiel** | Ein Knopf am Anfang der Spiele öffnet ein zufällig gewähltes Spiel. |
 | **Menü** | Die drei Striche oben links klappen eine kurze Liste aller Anwendungen auf. |
 | **Schnellsuche** | Die Lupe öffnet ein Suchfeld; schon beim Tippen bleiben nur passende Einträge stehen (Name, Beschreibung und Stichworte, ohne Rücksicht auf Groß- und Kleinschreibung oder Umlaut-Schreibweise wie „ä“/„ae“). Escape leert das Feld. |
@@ -33,7 +33,7 @@ einzelnes HTML-Dokument, ohne Server, ohne externe Abhängigkeiten.
 | **Datenschutz** | Zentraler Datenschutzhinweis für alle Anwendungen (Abschnitt `#datenschutz`); der erste Absatz steht sichtbar, der Rest ist aufklappbar und öffnet sich beim Aufruf über `#datenschutz` von selbst. |
 | **404-Seite** | Bei falscher Adresse (z. B. Groß- und Kleinschreibung) erscheint eine eigene Seite mit Links zu allen Anwendungen. Davor steht ein Fenster „Verbindungsaufbau“: Auf Knopfdruck wählt es sich wie ein altes 56k-Modem ein, mit im Browser erzeugtem Ton (keine Aufnahme); „Überspringen“ führt sofort zur Seite. |
 | **Als App** | Links unter dem Einleitungstext: Anleitung, wie sich die Seite über den Home-Bildschirm ohne Adressleiste öffnet (Web-App-Manifest); wo der Browser es anbietet, mit Knopf „Jetzt installieren“. |
-| **Offline** | Daneben legt „Jetzt herunterladen“ alle Seiten auf dem Gerät ab (etwa 10 MB), damit sie ohne Netz funktionieren; „Offline-Daten löschen“ entfernt sie wieder. Ohne diesen Klick wird nichts abgelegt. |
+| **Offline** | Daneben legt „Jetzt herunterladen“ alle Seiten auf dem Gerät ab (etwa 11 MB), damit sie ohne Netz funktionieren; „Offline-Daten löschen“ entfernt sie wieder. Ohne diesen Klick wird nichts abgelegt. |
 | **Schreib mir** | Rechts daneben öffnet „Mail schreiben“ das Mailprogramm mit einer Nachricht an operator@btm404.de – für Ideen und gefundene Fehler. |
 
 ---
