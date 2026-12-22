@@ -33,7 +33,7 @@ einzelnes HTML-Dokument, ohne Server, ohne externe Abhängigkeiten.
 | **Datenschutz** | Zentraler Datenschutzhinweis für alle Anwendungen (Abschnitt `#datenschutz`); der erste Absatz steht sichtbar, der Rest ist aufklappbar und öffnet sich beim Aufruf über `#datenschutz` von selbst. |
 | **404-Seite** | Bei falscher Adresse (z. B. Groß- und Kleinschreibung) erscheint eine eigene Seite mit Links zu allen Anwendungen. Davor steht ein Fenster „Verbindungsaufbau“: Auf Knopfdruck wählt es sich wie ein altes 56k-Modem ein, mit im Browser erzeugtem Ton (keine Aufnahme); „Überspringen“ führt sofort zur Seite. |
 | **Als App** | Links unter dem Einleitungstext: Anleitung, wie sich die Seite über den Home-Bildschirm ohne Adressleiste öffnet (Web-App-Manifest); wo der Browser es anbietet, mit Knopf „Jetzt installieren“. |
-| **Offline** | Daneben legt „Jetzt herunterladen“ alle Seiten auf dem Gerät ab (etwa 3 MB), damit sie ohne Netz funktionieren; „Offline-Daten löschen“ entfernt sie wieder. Ohne diesen Klick wird nichts abgelegt. |
+| **Offline** | Daneben legt „Jetzt herunterladen“ alle Seiten auf dem Gerät ab (etwa 10 MB), damit sie ohne Netz funktionieren; „Offline-Daten löschen“ entfernt sie wieder. Ohne diesen Klick wird nichts abgelegt. |
 | **Schreib mir** | Rechts daneben öffnet „Mail schreiben“ das Mailprogramm mit einer Nachricht an operator@btm404.de – für Ideen und gefundene Fehler. |
 
 ---
