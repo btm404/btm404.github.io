@@ -83,6 +83,7 @@ Funktion je nach Browser nicht zur Verfügung.
 ## Technik
 
 - Eine einzige HTML-Datei, reines HTML/CSS/JavaScript, keine Frameworks; JavaScript nur für Schnellsuche, Teilen-Knopf, Gruß, Deko, Kalender mit Mondphase, Uhr, Begrüßung, Zufallsspiel, Situationen, das Aufklappen des Datenschutzes, den Installationsknopf und die Offline-Funktion. Dazu `404.html`.
+- `w.html` und `f.html` sind Kurzadressen für Links der Überraschungspost; sie leiten nur weiter und speichern nichts.
 - `sw.js` (Service Worker) wird nur nach „Jetzt herunterladen“ (Offline) registriert; er beantwortet nur Abrufe der eigenen Seiten.
 - Strenge Content Security Policy: Die Seite darf nichts von außen nachladen.
 - `manifest.json` für die App-Ansicht; `og.png` ist das Vorschaubild für Messenger, `apple-touch-icon.png`, `icon-192.png` und `icon-512.png` sind die Symbole für den Home-Bildschirm aller Seiten.
